@@ -1,0 +1,147 @@
+/* ===== Reset básico ===== */ * 
+{ margin: 0;
+   padding: 0;
+    box-sizing: border-box;
+     font-family: "Segoe UI", Arial, sans-serif;
+     } 
+     /* ===== Cabecera ===== */
+      .header { 
+        background-color: #e7def3; 
+        padding: 10px 20px;
+        display: flex;
+         align-items: center;
+          justify-content: flex-start;
+           border-bottom: 2px solid #d3bff0;
+           }
+           .logo {
+             height: 60px;
+             max-width: 100%; 
+            }
+             /* ===== Contenedor principal ===== */
+              .contenedor { 
+                background-color: #f9f0f8;
+                 width: 85%;
+                 max-width: 700px;
+                 margin: 30px auto; 
+                 padding: 30px; 
+                 border-radius: 10px; 
+                 box-shadow: 0 2px 8px rgba(0,0,0,0.1); 
+                 text-align: center; 
+                 display: flex; 
+                 flex-direction: column; 
+                 align-items: center; 
+                } 
+                .contenedor h2 {
+                   color: #444; 
+                   margin-bottom: 10px; 
+                  }
+                  .contenedor hr {
+                     border: none; 
+                     border-top: 1px solid #ccc; 
+                     margin-bottom: 20px; width: 100%;
+                     }
+                      /* ===== Sección perfil ===== */ 
+                      .perfil { 
+                        display: flex; 
+                        flex-direction: column; 
+                        align-items: center; 
+                        width: 100%;
+                       } 
+                       .foto-perfil { 
+                        display: flex; 
+                        flex-direction: column; 
+                        align-items: center; 
+                        margin-bottom: 20px; 
+                      } 
+                      .img-perfil { 
+                        width: 100px; 
+                        height: 100px; 
+                        border-radius: 50%; 
+                        border: 2px solid #aaa; 
+                        object-fit: cover; 
+                        margin-bottom: 10px; 
+                      } 
+                      /* ===== Formularios ===== */ 
+                      .formulario {
+                         width: 100%; 
+                         display: flex; 
+                         flex-direction: column; 
+                         gap: 10px; 
+                        }
+                         .fila {
+                           display: flex; 
+                           gap: 10px; 
+                           justify-content: center; 
+                          } 
+                          .fila input { 
+                            flex: 1; 
+                            padding: 10px; 
+                            border-radius: 8px; 
+                            border: 1px solid #ccc; 
+                            background-color: #fff; 
+                            font-size: 14px; 
+                          } 
+                          /* ===== Botones ===== */ 
+                          .btn {
+                             background-color: #1f3b52; 
+                             color: white; 
+                             border: none; 
+                             border-radius: 6px; 
+                             padding: 8px 15px; 
+                             cursor: pointer; 
+                             font-size: 14px; 
+                             transition: background 0.2s ease-in-out;
+                             } 
+                             .btn:hover {
+                               background-color: #2d5878;
+                               }
+                             .botonesAbajo{
+                               display: flex; 
+                               flex-direction: column; 
+                               align-items: flex-end; 
+                               gap: 10px; 
+                               margin-top: 20px; 
+                              } 
+                              /* ===== Footer ===== */ 
+                              .footer { 
+                                background-color: #d8d3e5; 
+                                text-align: center; 
+                                padding: 15px 0; color: #333; 
+                                margin-top: 40px; 
+                                font-size: 14px;
+                               }
+                                /* ===== Responsividad (solo Flexbox) ===== */
+                                 @media (max-width: 768px) { 
+                                  .contenedor {
+                                     width: 90%; 
+                                     padding: 20px; 
+                                    } 
+                                    .fila { 
+                                      flex-direction: column; 
+                                      gap: 8px; 
+                                    } 
+                                    .fila input { 
+                                      width: 100%; 
+                                    } .botonesAbajo { 
+                                      align-items: center; 
+                                    } 
+                                  } @media (
+                                    max-width: 480px) { 
+                                    .contenedor { 
+                                      width: 95%; 
+                                      padding: 15px; 
+                                    } .logo { 
+                                      height: 45px; 
+                                    } 
+                                    .img-perfil {
+                                       width: 80px; 
+                                       height: 80px;
+                                      } 
+                                      .btn { 
+                                        width: 100%; 
+                                        font-size: 13px; 
+                                      } 
+                                      .botonesAbajo { 
+                                        width: 100%; 
+                                        align-items: stretch; } 
+                                      }

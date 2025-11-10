@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="../css/vistaRegistro.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+</head>
+
+<header>
+    <img src="../img/LogoTransparente.png" alt="LogoTransparente" width="150px">
+    <script src="../js/animacion.js"></script>
+</header>
+
+<body>
+    <div class="registro-box">   
+        <form action="../php/registro.php" method="POST">
+            <h3 class="subtitulo-registro">Regístrate en UKLM</h3>
+
+            <div class="nombre-field">
+                <input type="text" id="nombre" name="nombre" placeholder="Nombre" required><br><br>
+            </div>
+
+            <div class="apellido-field">
+                <input type="text" id="apellido" name="apellido" placeholder="Apellido" required><br><br>
+            </div>
+
+            <div class="username-field">
+                <input type="text" id="username" name="username" placeholder="Usuario" required><br><br>
+            </div>
+
+            <div class="email-field">
+                <input type="email" id="email" name="email" placeholder="Email" required><br><br>
+            </div>
+
+            <div class="password-field">
+                <input type="password" id="password" name="password" placeholder="Contraseña" required><br><br>
+            </div>
+
+            <div class="telefono-field">
+                <input type="text" id="telefono" name="telefono" placeholder="Teléfono" required><br><br>
+            </div>
+
+            <div class="genero-combo">
+                <select id="genero" name="genero" required>
+                    <option value="" disabled selected>Género</option>
+                    <option value="Hombre">Hombre</option>
+                    <option value="Mujer">Mujer</option>
+                    <option value="Otro">Otro</option>
+                </select><br><br>
+            </div>
+
+            <div class="tarjeta-field">
+                <input type="text" id="numero_tarjeta" name="numero_tarjeta" placeholder="Nº Tarjeta" required><br><br>
+            </div>
+
+            <div class="button-container">
+                <button class="boton-registro" type="submit">Registrarse</button>
+                <label>¿Ya tienes cuenta? <a class="texto-inicio" href="../index.html">Inicia sesión!</a></label>
+            </div>
+        </form>
+    </div>
+</body>
+
+<footer>
+    <p class="footer-text">© 2025 UKLM. Todos los derechos reservados.</p>
+</footer>
+</html>
