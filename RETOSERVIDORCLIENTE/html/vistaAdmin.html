@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Administrador - UKLM</title>
+  <link rel="stylesheet" href="../css/vistaAdmin.css" />
+</head>
+
+<body>
+  <header>
+    <img src="../img/LogoTransparente.png" alt="Logo UKLM" width="150px" /> <!-- Logo de la empresa-->
+  </header>
+
+  <main>
+    
+
+    <section class="perfil-admin"> 
+      <div class="foto-perfil">
+        <img src="../img/user.png" alt="imagen de perfil" class="img-perfil"><!-- Imagen de perfil genérica-->
+        <button type="button" class="btn" id="btnModificar" onclick="modificarDatos()">Modificar</button> <!-- el boton modificar para modificarlos datos de admin -->
+      </div>
+      <h3>Datos del Administrador</h3>
+      <form id="admin-form" class="form-grid"> <!--formulario para mostrar los datos del admin-->
+        <input type="text" id="NombreAdmin" placeholder="Nombre" readonly /> <!-- campo nombre del admin -->
+        <input type="text" id="ApellidoAdmin" placeholder="Apellidos" readonly /> <!--campo apellidos del admin-->
+        <input type="text" id="UsuarioAdmin" placeholder="Username" readonly /> <!--campo username del admin-->
+        <input type="email" id="EmailAdmin" placeholder="Email" readonly /> <!--campo email del admin-->
+        <input type="text" id="TelefonoAdmin" placeholder="Teléfono" readonly /> <!--campo telefono del admin-->
+        <input type="text" id="CuentaCorriente" placeholder="Cuenta Corriente" readonly /> <!--campo cuenta corriente del admin-->
+      </form>
+    </section>
+
+    <h3>Usuarios Registrados</h3> <!--titulo de la seccion de usuarios registrados-->
+    <table id="usuarios-registrados" class="tabla-usuarios"> <!--tabla para mostrar los usuarios registrados-->
+      <thead>
+        <tr>
+          <th>Seleccionar</th> <!--columna para seleccionar usuario-->
+          <th>Email</th>   <!--columna email-->
+          <th>Username</th> <!--columna username-->
+          <th>Teléfono</th> <!--columna telefono-->
+          <th>Nombre</th> <!--columna nombre-->
+          <th>Apellido</th> <!--columna apellidos-->
+          <th>Género</th> <!--columna genero-->
+          <th>NºTarjeta</th> <!--columna numero de tarjeta-->
+        </tr>
+      </thead>
+      <tbody id="usuarios-registrados-body"> 
+        <!-- Los usuarios se cargarán aquí dinámicamente -->    
+      </tbody>
+    </table>
+
+    <div class="acciones-usuarios"> <!--botones para modificar, eliminar y cerrar sesion-->
+      <button id="btnModificarUser">Modificar Usuario</button>
+      <button id="btnEliminarUser">Eliminar Usuario</button>
+      <button id="btnLogout">Cerrar Sesión</button>
+    </div>
+  </main>
+
+ 
+  <div id="modalEditar" class="modal hidden"> <!--modal para editar usuario-->
+    <div class="modal-content"> 
+      <h3>Editar Usuario</h3>
+      <form id="formEditarUsuario"> <!--formulario para editar usuario-->
+        <input type="hidden" id="editCODU" />
+        <input type="text" id="editEmail" placeholder="Email" required />
+        <input type="text" id="editUsername" placeholder="Username" required />
+        <input type="text" id="editTelefono" placeholder="Teléfono" required />
+        <input type="text" id="editNombre" placeholder="Nombre" required />
+        <input type="text" id="editApellidos" placeholder="Apellidos" required />
+        <input type="text" id="editGenero" placeholder="Género" required />
+        <input type="text" id="editTarjeta" placeholder="Nº Tarjeta" required />
+        <div class="modal-buttons">
+          <button type="submit">Guardar</button> <!--boton para guardar los cambios-->
+          <button type="button" id="btnCancelar">Cancelar</button> <!--boton para cancelar la edicion-->
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 UKLM. Todos los derechos reservados.</p>  <!--footer de la pagina-->
+  </footer>
+
+  <script src="../js/perfilAdmin.js"></script> <!--script para manejar la logica de la vista admin-->
+</body>
+</html>

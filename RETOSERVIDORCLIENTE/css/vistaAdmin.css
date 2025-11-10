@@ -1,0 +1,274 @@
+/* ===== Reset básico ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== Cabecera ===== */
+header {
+  background-color: #e7def3;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border-bottom: 2px solid #d3bff0;
+}
+
+header img {
+  height: 60px;
+  max-width: 100%;
+}
+
+/* ===== Cuerpo principal ===== */
+main {
+  background-color: #f9f0f8;
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== Sección de foto de perfil ===== */
+.perfil { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    width: 100%;
+    } 
+    .foto-perfil { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    margin-bottom: 20px; 
+    } 
+    .img-perfil { 
+    width: 100px; 
+    height: 100px; 
+    border-radius: 50%; 
+    border: 2px solid #aaa; 
+    object-fit: cover; 
+    margin-bottom: 10px; 
+    } 
+
+/* ===== Botón de modificar perfil ===== */
+.btn {
+  background-color: #1f3b52;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease-in-out;
+}
+
+.btn:hover {
+  background-color: #2d5878;
+}
+
+/* ===== Sección de datos del administrador ===== */
+.perfil-admin {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 25px;
+  width: 100%;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.perfil-admin h3 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.form-grid input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  font-size: 14px;
+  width: 100%;
+}
+
+.form-grid input[readonly] {
+  background-color: #f5f2fb;
+  color: #555;
+}
+
+/* ===== Tabla de usuarios ===== */
+h3 {
+  color: #333;
+  margin: 25px 0 15px;
+}
+
+.tabla-usuarios {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tabla-usuarios th {
+  background-color: #bca4e0;
+  color: #fff;
+  padding: 10px;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.tabla-usuarios td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.tabla-usuarios tr:nth-child(even) {
+  background-color: #f2ecfa;
+}
+
+/* ===== Sección de acciones ===== */
+.acciones-usuarios {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.acciones-usuarios button {
+  background-color: #1f3b52;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 18px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease-in-out;
+}
+
+.acciones-usuarios button:hover {
+  background-color: #2d5878;
+}
+
+/* ===== Modal de edición ===== */
+.modal.hidden {
+  display: none;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background-color: #ffffff;
+  padding: 25px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-content h3 {
+  color: #333;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+@keyframes fadeIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #d8d3e5;
+  text-align: center;
+  padding: 15px 0;
+  color: #333;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* ===== Responsividad ===== */
+@media (max-width: 768px) {
+  main {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .acciones-usuarios {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .acciones-usuarios button {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  header img {
+    height: 45px;
+  }
+
+  .img-perfil {
+    width: 90px;
+    height: 90px;
+  }
+
+  .btn,
+  .acciones-usuarios button {
+    width: 100%;
+    font-size: 13px;
+  }
+}
