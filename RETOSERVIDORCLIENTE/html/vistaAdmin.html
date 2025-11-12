@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Administrador - UKLM</title>
+  <link rel="stylesheet" href="../css/vistaAdmin.css" />
+</head>
+
+<body>
+  <header>
+    <img src="../img/LogoTransparente.png" alt="Logo UKLM" width="150px" />
+    <script src="js/animacion.js"></script>
+  </header>
+
+  <main>
+    <section class="perfil-admin"> 
+      <div class="foto-perfil">
+        <img src="../img/user.png" alt="imagen de perfil" class="img-perfil">
+        <button type="button" class="btn" id="btnModificar" onclick="modificarDatos()">Modificar</button>
+      </div>
+      <h3>Datos del Administrador</h3>
+      <form id="admin-form" class="form-grid">
+        <input type="text" id="NombreAdmin" placeholder="Nombre" readonly />
+        <input type="text" id="ApellidoAdmin" placeholder="Apellidos" readonly />
+        <input type="text" id="UsuarioAdmin" placeholder="Username" readonly />
+        <input type="email" id="EmailAdmin" placeholder="Email" readonly />
+        <input type="text" id="TelefonoAdmin" placeholder="Teléfono" readonly />
+        <input type="text" id="CuentaCorriente" placeholder="Cuenta Corriente" readonly />
+      </form>
+    </section>
+
+    <h3>Usuarios Registrados</h3>
+    <table id="usuarios-registrados" class="tabla-usuarios">
+      <thead>
+        <tr>
+          <th>Seleccionar</th>
+          <th>Email</th>
+          <th>Username</th>
+          <th>Teléfono</th>
+          <th>Nombre</th>
+          <th>Apellido</th>
+          <th>Género</th>
+          <th>NºTarjeta</th>
+        </tr>
+      </thead>
+      <tbody id="usuarios-registrados-body"></tbody>
+    </table>
+
+    <div class="acciones-usuarios">
+      <button id="btnModificarUser" class="btn">Modificar Usuario</button>
+      <button id="btnEliminarUser" class="btn">Eliminar Usuario</button>
+      <button id="btnLogout"class="btn">Cerrar Sesión</button>
+    </div>
+  </main>
+
+  <div id="modalEditar" class="modal hidden">
+  <div class="modal-content">
+    <h3>Editar Usuario</h3>
+    <form id="formEditarUsuario">
+      <input type="hidden" id="editCODU" name="id" />
+      <input type="text" id="editEmail" name="email" placeholder="Email" required />
+      <input type="text" id="editUsername" name="username" placeholder="Username" required />
+      <input type="text" id="editTelefono" name="telefono" placeholder="Teléfono" required />
+      <input type="text" id="editNombre" name="nombre" placeholder="Nombre" required />
+      <input type="text" id="editApellidos" name="apellido" placeholder="Apellidos" required />
+      <select id="editGenero" name="genero" required>
+        <option value="">Seleccionar género</option>
+        <option value="HOMBRE">HOMBRE</option>
+        <option value="MUJER">MUJER</option>
+        <option value="OTRO">OTRO</option>
+      </select>
+      <input type="text" id="editTarjeta" name="tarjeta" placeholder="Nº Tarjeta" required />
+
+      <div class="modal-buttons">
+        <button type="submit" class="btn">Guardar</button>
+        <button type="button" id="btnCancelar" class="btn">Cancelar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+  <footer>
+    <p>© 2025 UKLM. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="../js/perfilAdmin.js"></script>
+</body>
+</html>

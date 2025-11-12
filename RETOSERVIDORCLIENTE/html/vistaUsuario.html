@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Perfil de Usuario</title>
+  <link rel="stylesheet" href="../css/vistaUsuario.css" />
+</head>
+<body>
+  <header class="header">
+    <img src="../img/LogoTransparente.png" alt="Logo UKLM" class="logo">
+  </header>
+
+  <main class="contenedor">
+    <h2>Bienvenide a UKLM</h2>
+    <hr>
+
+    <section class="perfil">
+      <div class="foto-perfil">
+        <img src="../img/user.png" alt="imagen de perfil" class="img-perfil">
+        <button type="button" class="btn" id="btnModificar" onclick="modificarDatos()">Modificar</button>
+
+      </div>
+
+      <form id="formPerfil" class="formulario">
+        <div class="fila">
+           <input type="text" id="nombre" name="nombre" required placeholder="Nombre">
+
+          <input type="text" id="apellido" name="apellido" required placeholder="Apellidos">
+        </div>
+
+        <div class="fila">
+          <input type="text" id="username" name="username" required placeholder="UserName">
+        </div>
+
+        <div class="fila">
+           <input type="email" id="email" name="email" required placeholder="Email@email.com">
+        </div>
+
+        <div class="fila">
+          <input type="tel" id="telefono" name="telefono" required placeholder="Teléfono">
+
+          <input type="text" id="genero" name="genero" required placeholder="Género">
+        </div>
+
+        <div class="fila">
+         <input type="number" id="tarjeta" name="tarjeta" required placeholder="Nº de tarjeta">
+        </div>
+
+        <div class="botonesAbajo">
+          <button type="button" class = "btn" id ="btnCerrarSesion" onclick="cerrarSesion()">Cerrar Sesión</button>
+          <button type="button" class="btn eliminar" onclick="eliminarCuenta()">Eliminar cuenta</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025</p>
+  </footer>
+
+  <script src="../js/perfilUsuario.js"></script>
+  <script src="../js/logout.js"></script>
+</body>
+</html>

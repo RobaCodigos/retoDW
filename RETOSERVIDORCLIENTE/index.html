@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="css/index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de Sesión</title>
+</head>
+<header>
+    <img src="img/LogoTransparente.png" alt="logo" width="150px">
+</header>
+<body>
+    <div class="login-box">
+        <h3 class="subtitulo-is">Inicia sesión en UKLM</h3>
+        <form action="php/login.php" method="POST">
+            <div class="username-field">
+                <img class="user-icon" src="img/user.png" alt="icono usuario">
+                <input type="text" id="username" name="username" placeholder="Usuario" required><br><br>
+            </div>
+            <div class="password-field">
+                <svg class="password-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M12 17a2 2 0 0 0 2-2v-2h-4v2a2 2 0 0 0 2 2zm6-6h-1V9a5 5 0 0 0-10 0v2H6v10h12V11zM8 9a4 4 0 0 1 8 0v2H8V9z" />   
+                </svg>
+                <input type="password" id="password" name="password" placeholder="Contraseña" required><br><br>
+            </div>
+            <div class="button-container">
+                <button class="boton-is" type="submit">Iniciar Sesión</button>
+                <label for="Registrar">No tienes cuenta? <a class="texto-registro" href="html/vistaRegistro.html">Registrate!</a></label>
+            </div>
+        </form>
+    </div>
+    <script src="js/login.js"></script>
+
+</body>
+<footer>
+    <p class="footer-text">© 2025 UKLM. Todos los derechos reservados.</p>
+</footer>
+</html>
