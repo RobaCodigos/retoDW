@@ -29,7 +29,7 @@ main {
   margin: 30px auto;
   padding: 30px;
   border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -58,7 +58,7 @@ main {
     margin-bottom: 10px; 
     } 
 
-/* ===== Botón de modificar perfil ===== */
+/* ===== Botón de modificar perfil y acciones (general) ===== */
 .btn {
   background-color: #1f3b52;
   color: white;
@@ -111,7 +111,7 @@ main {
   color: #555;
 }
 
-/* ===== Tabla de usuarios ===== */
+/* ===== Tabla de usuarios y títulos H3 (general) ===== */
 h3 {
   color: #333;
   margin: 25px 0 15px;
@@ -145,7 +145,7 @@ h3 {
   background-color: #f2ecfa;
 }
 
-/* ===== Sección de acciones ===== */
+/* ===== Sección de acciones de usuarios ===== */
 .acciones-usuarios {
   display: flex;
   justify-content: center;
@@ -168,107 +168,23 @@ h3 {
 .acciones-usuarios button:hover {
   background-color: #2d5878;
 }
-
-/* ===== Modal de edición ===== */
-.modal.hidden {
-  display: none;
+.modal {
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
 }
 
-.modal {
-  position: fixed;
-  inset: 0;
-  background-color: rgba(0, 0, 0, 0.5);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 999;
+.modal:not(.hidden) {
+  opacity: 1;
+  pointer-events: all;
 }
 
 .modal-content {
-  background-color: #ffffff;
-  padding: 25px;
-  width: 90%;
-  max-width: 400px;
-  border-radius: 10px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-  animation: fadeIn 0.3s ease;
+  transform: scale(0.95);
+  transition: transform 0.25s ease;
 }
 
-.modal-content h3 {
-  color: #333;
-  margin-bottom: 15px;
-  text-align: center;
+.modal:not(.hidden) .modal-content {
+  transform: scale(1);
 }
 
-.modal-content input {
-  width: 100%;
-  padding: 10px;
-  margin-bottom: 10px;
-  border-radius: 6px;
-  border: 1px solid #ccc;
-}
-
-.modal-buttons {
-  display: flex;
-  justify-content: space-around;
-  margin-top: 15px;
-}
-
-@keyframes fadeIn {
-  from {
-    transform: scale(0.9);
-    opacity: 0;
-  }
-  to {
-    transform: scale(1);
-    opacity: 1;
-  }
-}
-
-/* ===== Footer ===== */
-footer {
-  background-color: #d8d3e5;
-  text-align: center;
-  padding: 15px 0;
-  color: #333;
-  margin-top: 40px;
-  font-size: 14px;
-}
-
-/* ===== Responsividad ===== */
-@media (max-width: 768px) {
-  main {
-    width: 95%;
-    padding: 20px;
-  }
-
-  .form-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .acciones-usuarios {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .acciones-usuarios button {
-    width: 80%;
-  }
-}
-
-@media (max-width: 480px) {
-  header img {
-    height: 45px;
-  }
-
-  .img-perfil {
-    width: 90px;
-    height: 90px;
-  }
-
-  .btn,
-  .acciones-usuarios button {
-    width: 100%;
-    font-size: 13px;
-  }
-}

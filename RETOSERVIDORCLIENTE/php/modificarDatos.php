@@ -22,7 +22,6 @@ if (
 }
 
 try {
-    // 1️⃣ Actualizar datos personales (tabla PERFIL)
     $sqlPerfil = "UPDATE PERFIL 
                   SET NOMBRE = :nombre, APELLIDOS = :apellido, USERNAME = :username,
                       EMAIL = :email, TELEFONO = :telefono
